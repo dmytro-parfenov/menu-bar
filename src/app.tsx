@@ -1,6 +1,6 @@
 import { FC } from 'react';
-import { appMenuBar } from './app-menu-bar/app-menu-bar';
+import { AppMenuBar } from './app-menu-bar/AppMenuBar';
 
 export const App: FC = () => {
-  return (<appMenuBar.component {...appMenuBar.properties}/>)
+  return <AppMenuBar />;
 }
